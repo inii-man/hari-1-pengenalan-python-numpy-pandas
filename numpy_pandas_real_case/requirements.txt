@@ -1,0 +1,19 @@
+# NumPy & Pandas Tutorial - BMW Sales Analysis
+# Python 3.9+
+# Focus: Pure NumPy and Pandas data analysis (no visualization)
+
+# Core Data Science Libraries
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Jupyter Environment
+jupyter>=1.0.0
+jupyterlab>=4.0.0
+
+# Optional: Enhanced functionality
+ipywidgets>=8.0.0
+openpyxl>=3.1.0  # For Excel file support
+xlrd>=2.0.0      # For reading older Excel formats
+
+# Optional: Performance boost for large computations
+numba>=0.57.0
